@@ -43,11 +43,11 @@ MOT16
 
 2. Transform all images under all img1 under each MOT folder into videos by:
 
-ffmpeg -framerate 25 -i %06d.jpg -c:v libx264 -profile:v high -crf 20 -pix_fmt yuv420p MOT16-13.mp4
+`ffmpeg -framerate 25 -i %06d.jpg -c:v libx264 -profile:v high -crf 20 -pix_fmt yuv420p MOT16-13.mp4`
 
 3. Then run:
 
-python3 track.py --source /home/mikel.brostrom/Documents/TrackEval/data/MOT16/train/MOT16-XX/MOT16-XX.mp4 –save-txt
+`python3 track.py --source /home/mikel.brostrom/Documents/TrackEval/data/MOT16/train/MOT16-XX/MOT16-XX.mp4 –save-txt`
 
 on all the videos and save the results under this cloned repo:
 

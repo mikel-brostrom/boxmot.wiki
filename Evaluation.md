@@ -97,7 +97,7 @@ Then you can run the combined evaluation (on all sequences) by:
 
 if you want to evaluate a single sequence you can use the --SEQ_INFO flag:
 
-`python scripts/run_mot_challenge.py --SEQ_INFO MOT16-04 --BENCHMARK MOT16 --TRACKERS_TO_EVAL humancrowd_yolov5_deep_sort --METRICS CLEAR Identity --USE_PARALLEL False --NUM_PARALLEL_CORES 1`
+`python scripts/run_mot_challenge.py --SEQ_INFO MOT16-04 --BENCHMARK MOT16 --TRACKERS_TO_EVAL humancrowd_yolov5_deep_sort --METRICS CLEAR Identity --USE_PARALLEL False --NUM_PARALLEL_CORES 4`
 
 NOTICE! That this evaluation is on the train MOT dataset
 

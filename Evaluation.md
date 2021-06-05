@@ -5,29 +5,30 @@
 under downloads. The structure of the downloaded data:
 
 ```
-
-MOT16
-├── train
-│   ├── MOT16-02
-│   │   ├── det
-│   │   ├── gt
-│   │   ├── img1
-│   │   └── seqinfo.ini
-│   ├── MOT16-04
-│   ├── MOT16-05
-│   ├── MOT16-09
-│   ├── MOT16-10
-│   ├── MOT16-11
-│   └── MOT16-13
-│
-└── test
-    ├── MOT16-02
-    ├── MOT16-04
-    ├── MOT16-05
-    ├── MOT16-09
-    ├── MOT16-10
-    ├── MOT16-11
-    └── MOT16-13
+~
+├── TrackEval
+    ├── data
+        ├── MOT16
+            ├── train
+            │   ├── MOT16-02
+            │   │   ├── det
+            │   │   ├── gt
+            │   │   ├── img1
+            │   │   └── seqinfo.ini
+            │   ├── MOT16-04
+            │   ├── MOT16-05
+            │   ├── MOT16-09
+            │   ├── MOT16-10
+            │   ├── MOT16-11
+            │   └── MOT16-13
+            └── test
+                ├── MOT16-02
+                ├── MOT16-04
+                ├── MOT16-05
+                ├── MOT16-09
+                ├── MOT16-10
+                ├── MOT16-11
+                └── MOT16-13
 
 ```
 
@@ -39,29 +40,24 @@ The folder structure after this:
 
 ```
 
-MOT16
-├── train
-│   ├── MOT16-02
-│   │       ├── det
-│   │       ├── gt
-│   │       ├── img1
-│   │       └── seqinfo.ini
-│   │       └── MOT16-02.mp4
-│   ├── MOT16-04
-│   ├── MOT16-05
-│   ├── MOT16-09
-│   ├── MOT16-10
-│   ├── MOT16-11
-│   └── MOT16-13
-│
-└── test
-    ├── MOT16-02
-    ├── MOT16-04
-    ├── MOT16-05
-    ├── MOT16-09
-    ├── MOT16-10
-    ├── MOT16-11
-    └── MOT16-13
+~
+├── TrackEval
+    ├── data
+        ├── MOT16
+            ├── train
+            │   ├── MOT16-02
+            │   │   ├── det
+            │   │   ├── gt
+            │   │   ├── img1
+            │   │   ├── seqinfo.ini
+            │   │   └── MOT16-02.mp4
+            │   ├── MOT16-04
+            │   ├── MOT16-05
+            │   ├── MOT16-09
+            │   ├── MOT16-10
+            │   ├── MOT16-11
+            │   └── MOT16-13
+            ...
 
 ```
 

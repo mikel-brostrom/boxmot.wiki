@@ -1,3 +1,8 @@
+0. Get a Yolov5-compatible model trained on the crowd-human-dataset:
+
+https://drive.google.com/file/d/1gglIwqxaH2iTvy6lZlXuAcMpd_U0GCUb/view
+
+
 1. Download MOT16 data from:
 
 `https://motchallenge.net/data/MOT16/`

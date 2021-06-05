@@ -37,11 +37,11 @@ under downloads. The structure of the relevant part of the downloaded data:
 
 ```
 
-2. Transform the images under all img1 folders for each MOT folder into videos by:
+2. Transform the images under all img1 folders for each MOT folder into videos by (check seq rate for each video under https://motchallenge.net/data/MOT16/):
 
-`ffmpeg -framerate 25 -i %06d.jpg -c:v libx264 -profile:v high -crf 20 -pix_fmt yuv420p ../MOT16-13.mp4`
+`ffmpeg -framerate <frame-rate-of-seq> -i %06d.jpg -c:v libx264 -profile:v high -crf 20 -pix_fmt yuv420p ../MOT16-13.mp4`
 
-in order to enable the result generation by the tracker
+in order to enable the result generation by the tracker.
 
 The folder structure after running this command for each img1 folder:
 

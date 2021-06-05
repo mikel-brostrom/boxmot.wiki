@@ -6,7 +6,7 @@ Welcome to the Yolov5_DeepSort_Pytorch wiki!
 ***
 
 
-* Evaluatio
+* Evaluation
 
 1. Download MOT16 data from:
 

@@ -2,7 +2,7 @@
 
 `https://motchallenge.net/data/MOT16/`
 
-under downloads. The structure of the downloaded data:
+under downloads. The structure of the relevant part of the downloaded data:
 
 ```
 ~

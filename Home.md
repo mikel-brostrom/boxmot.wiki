@@ -75,6 +75,7 @@ trackeval
 
 Then you can run the combined evaluation (on all sequences) by:
 
+`cd trackeval`
 `python scripts/run_mot_challenge.py --BENCHMARK MOT16 --TRACKERS_TO_EVAL ch_yolov5m_deep_sort --METRICS CLEAR Identity --USE_PARALLEL False --NUM_PARALLEL_CORES 4`
 
 if you want to evaluate a single sequence you can use the --SEQ_INFO flag:

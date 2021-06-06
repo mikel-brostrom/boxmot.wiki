@@ -15,19 +15,11 @@ under downloads. The structure of the relevant part of the downloaded data:
     ├── data
         ├── MOT16
             ├── train
-            │   ├── MOT16-02
-            │   │   ├── det
-            │   │   ├── gt
-            │   │   ├── img1
-            │   │   └── seqinfo.ini
-            │   ├── MOT16-04
-            │   ├── MOT16-05
-            │   ├── MOT16-09
-            │   ├── MOT16-10
-            │   ├── MOT16-11
-            │   └── MOT16-13
-            └── test
                 ├── MOT16-02
+                │   ├── det
+                │   ├── gt
+                │   ├── img1
+                │   └── seqinfo.ini
                 ├── MOT16-04
                 ├── MOT16-05
                 ├── MOT16-09
@@ -35,44 +27,14 @@ under downloads. The structure of the relevant part of the downloaded data:
                 ├── MOT16-11
                 └── MOT16-13
 
-```
-
-2. Transform the images under all img1 folders for each MOT folder into videos by (check seq rate for each video under https://motchallenge.net/data/MOT16/):
-
-`ffmpeg -framerate <frame-rate-of-seq> -i %06d.jpg -c:v libx264 -profile:v high -crf 20 -pix_fmt yuv420p ../MOT16-13.mp4`
-
-in order to enable the result generation by the tracker.
-
-The folder structure after running this command for each img1 folder:
 
 ```
 
-~
-├── TrackEval
-    ├── data
-        ├── MOT16
-            ├── train
-            │   ├── MOT16-02
-            │   │   ├── det
-            │   │   ├── gt
-            │   │   ├── img1
-            │   │   ├── seqinfo.ini
-            │   │   └── MOT16-02.mp4
-            │   ├── MOT16-04
-            │   ├── MOT16-05
-            │   ├── MOT16-09
-            │   ├── MOT16-10
-            │   ├── MOT16-11
-            │   └── MOT16-13
-            ...
+2. Then run:
 
-```
+`python3 track.py --source ~/TrackEval/data/MOT16/train/MOT16-XX/img1 -–save-txt`
 
-3. Then run:
-
-`python3 track.py --source ~/TrackEval/data/MOT16/train/MOT16-XX/MOT16-XX.mp4 –save-txt`
-
-on all the videos and save the results under this cloned repo:
+on all img folders and place the results under this cloned repo:
 
 `https://github.com/JonathonLuiten/TrackEval ` (which according to: `https://github.com/dendorferpatrick/MOTChallengeEvalKit` is 'the new official python (MOT) evaluation code)
 
@@ -113,35 +75,35 @@ Obtained metrics:
 
 ```
 
-CLEAR: humancrowd_yolov5_deep_sort-pedestrianMOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
-MOT16-02                           34.363    76.061    34.969    42.186    85.392    16.667    42.593    40.741    24.265    7523      10310     1287      108       9         23        22        240       
-MOT16-04                           60.09     75.95     60.298    74.176    84.239    42.169    40.964    16.867    42.25     35276     12281     6600      99        35        34        14        341       
-MOT16-05                           54.488    76.493    55.603    72.998    80.756    44        47.2      8.8       37.328    4977      1841      1186      76        55        59        11        156       
-MOT16-09                           60.167    81.933    61.138    78.258    82.05     56        36        8         46.029    4114      1143      900       51        14        9         2         74        
-MOT16-10                           52.931    74.668    53.824    64.166    86.119    29.63     53.704    16.667    36.676    7904      4414      1274      110       16        29        9         333       
-MOT16-11                           58.208    83.949    58.633    80.663    78.548    55.072    34.783    10.145    45.261    7400      1774      2021      39        38        24        7         82        
-MOT16-13                           30.934    68.282    31.948    47.066    75.688    12.15     57.944    29.907    16.006    5389      6061      1731      116       13        62        32        330       
-COMBINED                           51.614    76.444    52.156    65.741    82.874    34.816    46.422    18.762    36.128    72583     37824     14999     599       180       240       97        1556      
+CLEAR: ch_yolov5m_deep_sort-pedestrianMOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+MOT16-02                           34.683    76.198    35.468    42.225    86.205    16.667    46.296    37.037    24.632    7530      10303     1205      140       9         25        20        268       
+MOT16-04                           60.042    76.018    60.26     74.08     84.278    42.169    42.169    15.663    42.276    35230     12327     6572      104       35        35        13        362       
+MOT16-05                           54.928    76.317    55.94     73.614    80.639    43.2      49.6      7.2       37.494    5019      1799      1205      69        54        62        9         154       
+MOT16-09                           59.787    81.926    60.681    77.915    81.887    52        48        0         45.704    4096      1161      906       47        13        12        0         74        
+MOT16-10                           52.63     74.655    53.572    64.182    85.814    31.481    53.704    14.815    36.363    7906      4412      1307      116       17        29        8         328       
+MOT16-11                           57.717    83.9      58.153    80.717    78.153    52.174    37.681    10.145    44.722    7405      1769      2070      40        36        26        7         82        
+MOT16-13                           31.135    68.18     32.14     47.109    75.886    11.215    57.009    31.776    16.145    5394      6056      1714      115       12        61        34        333       
+COMBINED                           51.6      76.464    52.172    65.739    82.893    34.043    48.356    17.602    36.128    72580     37827     14979     631       176       250       91        1601      
 
-Identity: humancrowd_yolov5_deep_sort-pedestrianIDF1      IDR       IDP       IDTP      IDFN      IDFP      
-MOT16-02                           32.556    24.32     49.228    4337      13496     4473      
-MOT16-04                           64.234    60.397    68.591    28723     18834     13153     
-MOT16-05                           41.353    39.366    43.55     2684      4134      3479      
-MOT16-09                           51.757    50.561    53.012    2658      2599      2356      
-MOT16-10                           56.792    49.553    66.507    6104      6214      3074      
-MOT16-11                           50.605    51.286    49.942    4705      4469      4716      
-MOT16-13                           36.931    29.948    48.16     3429      8021      3691      
-COMBINED                           53.175    47.678    60.104    52640     57767     34942     
+Identity: ch_yolov5m_deep_sort-pedestrianIDF1      IDR       IDP       IDTP      IDFN      IDFP      
+MOT16-02                           34.44     25.655    52.376    4575      13258     4160      
+MOT16-04                           65.762    61.783    70.289    29382     18175     12420     
+MOT16-05                           39.595    37.87     41.485    2582      4236      3642      
+MOT16-09                           51.72     50.466    53.039    2653      2604      2349      
+MOT16-10                           53.207    46.501    62.173    5728      6590      3485      
+MOT16-11                           50.576    51.406    49.773    4716      4458      4759      
+MOT16-13                           38.733    31.389    50.563    3594      7856      3514      
+COMBINED                           53.777    48.213    60.793    53230     57177     34329     
 
-Count: humancrowd_yolov5_deep_sort-pedestrianDets      GT_Dets   IDs       GT_IDs    
-MOT16-02                           8810      17833     57        54        
-MOT16-04                           41876     47557     115       83        
-MOT16-05                           6163      6818      43        125       
-MOT16-09                           5014      5257      25        25        
-MOT16-10                           9178      12318     52        54        
-MOT16-11                           9421      9174      62        69        
-MOT16-13                           7120      11450     59        107       
-COMBINED                           87582     110407    413       517
+Count: ch_yolov5m_deep_sort-pedestrianDets      GT_Dets   IDs       GT_IDs    
+MOT16-02                           8735      17833     54        54        
+MOT16-04                           41802     47557     118       83        
+MOT16-05                           6224      6818      42        125       
+MOT16-09                           5002      5257      27        25        
+MOT16-10                           9213      12318     52        54        
+MOT16-11                           9475      9174      65        69        
+MOT16-13                           7108      11450     64        107       
+COMBINED                           87559     110407    422       517
 
 
 ```

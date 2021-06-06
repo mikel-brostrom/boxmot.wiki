@@ -1,11 +1,11 @@
 ## How to evaluate
 
-0. Get a Yolov5-compatible model trained on the crowd-human-dataset:
+1. Get a Yolov5-compatible model trained on the crowd-human-dataset:
 
 https://drive.google.com/file/d/1gglIwqxaH2iTvy6lZlXuAcMpd_U0GCUb/view
 
 
-1. Download MOT16 data from:
+2. Download MOT16 data from:
 
 `https://motchallenge.net/data/MOT16/`
 
@@ -32,7 +32,7 @@ under downloads. The structure of the relevant part of the downloaded data:
 
 ```
 
-2. Then run:
+3. Then run:
 
 `python3 track.py --source ~/TrackEval/data/MOT16/train/MOT16-XX/img1 --save-txt`
 

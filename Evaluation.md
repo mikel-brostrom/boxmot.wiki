@@ -32,7 +32,7 @@ under downloads. The structure of the relevant part of the downloaded data:
 
 2. Then run:
 
-`python3 track.py --source ~/TrackEval/data/MOT16/train/MOT16-XX/img1 -–save-txt`
+`python3 track.py --source ~/TrackEval/data/MOT16/train/MOT16-XX/img1 --save-txt`
 
 on all img folders and place the results under this cloned repo:
 

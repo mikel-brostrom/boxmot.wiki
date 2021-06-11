@@ -133,3 +133,5 @@ COMBINED                           79105     110407    361       517
 
 We achieve state of the art results in ML (Ratio of mostly lost trajectories) and IDs (Number of identity switches).
 By hovering over the metric in [this table](https://motchallenge.net/results/MOT16/) you can read about them.
+
+Thanks to [zengjie617789](https://github.com/zengjie617789) for helping out with this evaluation!

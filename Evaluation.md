@@ -126,7 +126,8 @@ COMBINED                           79105     110407    361       517
 | POI | 66.1 | 65.1 | 34.0% | 20.8% | 805 | <5.0 |
 | CTrackerV1 | 67.6 | 57.2 | 32.9% | 23.1% | 1897 | 6.8 |
 | FairMOT | 74.9 | 72.8 | 44.7% | 15.9% | 1074 | 25.9 |
-| **yolov5m_crowdhuman+deep_sort** | 53.8 | 54.6 | 23.7% | **17.0%** | **361** | <21 (Nvidia quadro P2000) |
+| **yolov5m_crowdhuman+deep_sort** (conf_thres=0.5) | 53.8 | 54.6 | 23.7% | **17.0%** | **361** | <21 (Nvidia quadro P2000) |
+| **yolov5m_crowdhuman+deep_sort** (conf_thres=0.5) | 53.8 | 54.6 | 23.7% | **17.0%** | **361** | <21 (Nvidia quadro P2000) |
 
 We achieve state of the art results in ML (Ratio of mostly lost trajectories) and IDs (Number of identity switches).
 By hovering over the metric in [this table](https://motchallenge.net/results/MOT16/) you can read about them.

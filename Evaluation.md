@@ -47,16 +47,17 @@ The results should be stored in a dedicated folder for the tracker's result, in 
 trackeval
  ├── data
      ├── trackers
-         ├── mot_challange
+         ├── mot_challenge
              ├── MOT16-train
                  ├── ch_yolov5m_deep_sort
-                     ├── MOT16-02.txt
-                     ├── MOT16-04.txt
-                     ├── MOT16-05.txt
-                     ├── MOT16-09.txt
-                     ├── MOT16-10.txt
-                     ├── MOT16-11.txt
-                     ├── MOT16-13.txt
+                     ├── data
+                         ├── MOT16-02.txt
+                         ├── MOT16-04.txt
+                         ├── MOT16-05.txt
+                         ├── MOT16-09.txt
+                         ├── MOT16-10.txt
+                         ├── MOT16-11.txt
+                         └── MOT16-13.txt
 
 ```
 

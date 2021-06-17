@@ -1,79 +1,29 @@
 ## How to evaluate
 
-1. Get a Yolov5-compatible model trained on the crowd-human-dataset:
+1. Download [this model](https://drive.google.com/file/d/1gglIwqxaH2iTvy6lZlXuAcMpd_U0GCUb/view), trained on the crowd-human-dataset, and place it under Yolov5_DeepSort_Pytorch/yolov5/weights/
 
-https://drive.google.com/file/d/1gglIwqxaH2iTvy6lZlXuAcMpd_U0GCUb/view
+2. Update the model to load in tracker
 
-
-2. Download MOT16 data from:
-
-`https://motchallenge.net/data/MOT16/`
-
-under downloads. The structure of the relevant part of the downloaded data:
-
-```
-~
-├── TrackEval
-    ├── data
-        ├── MOT16
-            ├── train
-                ├── MOT16-02
-                │   ├── det
-                │   ├── gt
-                │   ├── img1
-                │   └── seqinfo.ini
-                ├── MOT16-04
-                ├── MOT16-05
-                ├── MOT16-09
-                ├── MOT16-10
-                ├── MOT16-11
-                └── MOT16-13
-
-
+Change
+```python
+parser.add_argument('--yolo_weights', type=str, default='yolov5/weights/yolov5s.pt', help='model.pt path')
 ```
 
-3. Then run:
+to
 
-`python3 track.py --source ~/TrackEval/data/MOT16/train/MOT16-XX/img1 --save-txt`
-
-on all img folders and place the results under this cloned repo:
-
-`https://github.com/JonathonLuiten/TrackEval ` (which according to: `https://github.com/dendorferpatrick/MOTChallengeEvalKit` is 'the new official python (MOT) evaluation code)
-
-The results should be stored in a dedicated folder for the tracker's result, in this case 'ch_yolov5m_deep_sort':
-
+```python
+parser.add_argument('--yolo_weights', type=str, default='yolov5/weights/crowdhuman_yolov5m.pt', help='model.pt path')
 ```
 
-trackeval
- ├── data
-     ├── trackers
-         ├── mot_challenge
-             ├── MOT16-train
-                 ├── ch_yolov5m_deep_sort
-                     ├── data
-                         ├── MOT16-02.txt
-                         ├── MOT16-04.txt
-                         ├── MOT16-05.txt
-                         ├── MOT16-09.txt
-                         ├── MOT16-10.txt
-                         ├── MOT16-11.txt
-                         └── MOT16-13.txt
+3. Run the evaluation script
 
+```bash
+./MOT16_eval/eval.sh  
 ```
 
-Then you can run the combined evaluation (on all sequences) by:
+NOTICE! That this evaluation is performed on the train split of the MOT16 dataset and NOT the test split
 
-`cd trackeval`
-
-`python scripts/run_mot_challenge.py --BENCHMARK MOT16 --TRACKERS_TO_EVAL ch_yolov5m_deep_sort --METRICS CLEAR Identity --USE_PARALLEL False --NUM_PARALLEL_CORES 4`
-
-if you want to evaluate a single sequence you can use the --SEQ_INFO flag:
-
-`python scripts/run_mot_challenge.py --SEQ_INFO MOT16-04 --BENCHMARK MOT16 --TRACKERS_TO_EVAL humancrowd_yolov5_deep_sort --METRICS CLEAR Identity --USE_PARALLEL False --NUM_PARALLEL_CORES 4`
-
-NOTICE! That this evaluation is on the train MOT dataset
-
-Obtained metrics:
+## Obtained metrics:
 
 
 ```
@@ -111,7 +61,7 @@ COMBINED                           79105     110407    361       517
 
 ```
 
-# Crowd-human Yolov5m Deep Sort compared to other online trackers
+## Crowd-human Yolov5m Deep Sort compared to other online trackers
 
 | Tracker  | MOTA | IDF1 | MT | ML | IDs | FPS
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |

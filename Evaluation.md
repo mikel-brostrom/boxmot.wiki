@@ -21,7 +21,7 @@ parser.add_argument('--yolo_weights', type=str, default='yolov5/weights/crowdhum
 ./MOT16_eval/eval.sh  
 ```
 
-NOTICE! That this evaluation is performed on the train split of the MOT16 dataset and NOT the test split
+NOTICE! This MOT16 evaluation is performed on the train split, NOT the test split, as the test ground truth is not publicly available. However, this is not an issue as the train dataset is actually never used for training.
 
 ## Obtained metrics:
 

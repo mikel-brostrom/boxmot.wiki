@@ -2,20 +2,7 @@
 
 1. Download [this model](https://drive.google.com/file/d/1gglIwqxaH2iTvy6lZlXuAcMpd_U0GCUb/view), trained on the crowd-human-dataset, and place it under Yolov5_DeepSort_Pytorch/yolov5/weights/
 
-2. Update the model to load in tracker
-
-Change
-```python
-parser.add_argument('--yolo_weights', type=str, default='yolov5/weights/yolov5s.pt', help='model.pt path')
-```
-
-to
-
-```python
-parser.add_argument('--yolo_weights', type=str, default='yolov5/weights/crowdhuman_yolov5m.pt', help='model.pt path')
-```
-
-3. Run the evaluation script
+2. Run the evaluation script
 
 ```bash
 ./MOT16_eval/eval.sh  

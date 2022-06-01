@@ -32,10 +32,10 @@ https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch/releases
 | POI | 66.1 | 65.1 | 34.0% | 20.8% | 805 | <5.0 |
 | CTrackerV1 | 67.6 | 57.2 | 32.9% | 23.1% | 1897 | 6.8 |
 | FairMOT | 74.9 | 72.8 | 44.7% | 15.9% | 1074 | 25.9 |
-| **yolov5m_crowdhuman+deep_sort_osnet_x0_25** (conf_thres=0.5) | 55.1 | 60.9 | 153 | 122 | 433 | <21 (Nvidia quadro P2000) |
+| **yolov5m_crowdhuman+deep_sort_osnet_x0_25** (conf_thres=0.5) | 60.7 | 63.6 | 240 | 1415 | 125 | <21 (Nvidia quadro P2000) |
 
 
-We achieve state of the art results in ML (Ratio of mostly lost trajectories) and IDs (Number of identity switches).
+We achieve state of the art results in IDs (Number of identity switches) by a large margin.
 By hovering over the metric in [this table](https://motchallenge.net/results/MOT16/) you can read about them.
 
 Thanks to [zengjie617789](https://github.com/zengjie617789) for helping out with this evaluation!

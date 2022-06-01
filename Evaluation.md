@@ -14,7 +14,7 @@ The best metrics for each release can be found here
 
 https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch/releases
 
-## Crowd-human Yolov5m Deep Sort compared to other online trackers
+## Yolov5_DeepSort_OSNet compared to other online trackers
 
 NOTICE! This MOT16 evaluation is performed on the train split, NOT the test split, as the test ground truth is not publicly available. However, this is not an issue as the train dataset is actually never used for training.
 

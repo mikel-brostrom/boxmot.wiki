@@ -47,8 +47,7 @@ MAATrack | 62.0 | 75.9 | 79.4 | 60.2 | 64.2 | 1,452 | 189.1
 ByteTrack | 63.1 | 77.3 | 80.3 | 62.0 | 64.5 | 2,196 | 29.6
 DeepSORT* | 61.2 | 74.5 | 78.0 | 59.7 | 63.1 | 1,821 | 13.8
 StrongSORTours | 63.5 | 78.5 | 78.3 | 63.7 | 63.6 | 1,446 | 7.5
-StrongSORT+ours | 63.7 | 79.0 | 78.3 | 64.1 | 63.6 | 1,401 | 7.4
-StrongSORT++ours | 64.4 | 79.5 | 79.6 | 64.4 | 64.6 | 1,194 | 7.1
+
 
 We achieve state of the art results in IDs (Number of identity switches) by a large margin.
 By hovering over the metric in [this table](https://motchallenge.net/results/MOT16/) you can read about them.

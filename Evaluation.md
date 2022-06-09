@@ -46,7 +46,7 @@ GRTU  | 62.0 | 75.0 | 74.9 | 62.1 | 62.1 | 1,812 | 3.6
 MAATrack | 62.0 | 75.9 | 79.4 | 60.2 | 64.2 | 1,452 | **189.1**
 ByteTrack | 63.1 | 77.3 | **80.3** | 62.0 | **64.5** | 2,196 | 29.6
 DeepSORT* | 61.2 | 74.5 | 78.0 | 59.7 | 63.1 | 1,821 | 13.8
-StrongSORTours | **63.5** | **78.5** | 78.3 | 63.7 | 63.6 | 1,446 | 7.5
+StrongSORTours | **63.5** | **78.5** | 78.3 | **63.7** | 63.6 | 1,446 | 7.5
 
 
 We achieve state of the art results in IDs (Number of identity switches) by a large margin.

@@ -17,7 +17,7 @@ https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch/releases
 ## Yolov5_StrongSort_OSNet compared to other online trackers
 
 NOTICE! This MOT16 evaluation is performed on the train split, NOT the test split, as the test ground truth is not publicly available. However, this is not an issue as the train dataset is actually never used for training. Moreover, our detector is a modest Yolov5m
-trained on the CrowdHuman dataset.
+trained on the CrowdHuman dataset which is limiting our results.
 
 | Method  | HOTA(↑) | IDF1(↑) | MOTA(↑) | AssA(↑) | DetA(↑) | IDs(↓) | FPS(↑)
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |

@@ -76,7 +76,7 @@ Identity: rep_1280_ecc_woc_nsa_ema_mc-pedestrian           IDF1      IDR       I
 COMBINED                           66.889    58.056    78.893    64098     46309     17149
 ```
 
-So, in conclusion:
+## Final results
 
 Yolov5 + StrongSORT with OSNet (with BoT (OSNet), ECC, NSA, EMA, MC, woC and no AFLink nor GSI as it is only intended to be used online)
 

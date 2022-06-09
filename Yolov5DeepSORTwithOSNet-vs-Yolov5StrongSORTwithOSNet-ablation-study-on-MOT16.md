@@ -1,4 +1,4 @@
-Yolov5DeepSORTwithOSNet
+## Yolov5DeepSORTwithOSNet
 
 ```bash
 HOTA: rep_1280-pedestrian          HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
@@ -9,7 +9,9 @@ Identity: rep_1280-pedestrian      IDF1      IDR       IDP       IDTP      IDFN 
 COMBINED                           64.31     55.841    75.807    61652     48755     19676     
 ```
 
-Yolov5StrongSORTwithOSNet (ecc)
+## Yolov5StrongSORTwithOSNet
+
+### (ecc)
 
 ```bash
 HOTA: rep_1280_ecc-pedestrian      HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
@@ -22,7 +24,7 @@ Identity: rep_1280_ecc-pedestrian  IDF1      IDR       IDP       IDTP      IDFN 
 COMBINED                           64.399    55.938    75.876    61760     48647     19636  
 ```
 
-Yolov5StrongSORTwithOSNet (ecc + woc)
+### (ecc + woc)
 
 ```bash
 HOTA: rep_1280_ecc_woc-pedestrian  HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
@@ -35,7 +37,7 @@ Identity: rep_1280_ecc_woc-pedestrianIDF1      IDR       IDP       IDTP      IDF
 COMBINED                           64.942    56.443    76.455    62317     48090     19191
 ```
 
-Yolov5StrongSORTwithOSNet (ecc + woc + nsa)
+### (ecc + woc + nsa)
 
 ```bash
 HOTA: rep_1280_ecc_woc_nsa-pedestrianHOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
@@ -48,7 +50,7 @@ Identity: rep_1280_ecc_woc_nsa-pedestrianIDF1      IDR       IDP       IDTP     
 COMBINED                           65.139    56.597    76.719    62487     47920     18962
 ```
 
-Yolov5StrongSORTwithOSNet (ecc + woc + nsa + ema)
+### (ecc + woc + nsa + ema)
 
 ```bash
 HOTA: rep_1280_ecc_woc_nsa_ema-pedestrianHOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
@@ -61,7 +63,7 @@ Identity: rep_1280_ecc_woc_nsa_ema-pedestrianIDF1      IDR       IDP       IDTP 
 COMBINED                           66.877    58.068    78.837    64111     46296     17210
 ```
 
-Yolov5StrongSORTwithOSNet (ecc + woc + nsa + ema + mc)
+### (ecc + woc + nsa + ema + mc)
 
 ```bash
 HOTA: rep_1280_ecc_woc_nsa_ema_mc-pedestrian               HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)

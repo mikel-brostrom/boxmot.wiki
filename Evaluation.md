@@ -1,6 +1,6 @@
 ## How to evaluate
 
-1. Download [this model](https://drive.google.com/file/d/1gglIwqxaH2iTvy6lZlXuAcMpd_U0GCUb/view), trained on the crowd-human-dataset, and place it under Yolov5_DeepSort_Pytorch/yolov5/weights/
+1. Download [this model](https://drive.google.com/file/d/1gglIwqxaH2iTvy6lZlXuAcMpd_U0GCUb/view), trained on the crowd-human-dataset, and place it under Yolov5_StrongSORT_Pytorch/yolov5/weights/
 
 2. Run the evaluation script
 
@@ -14,9 +14,10 @@ The best metrics for each release can be found here
 
 https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch/releases
 
-## Yolov5_DeepSort_OSNet compared to other online trackers
+## Yolov5_StrongSort_OSNet compared to other online trackers
 
-NOTICE! This MOT16 evaluation is performed on the train split, NOT the test split, as the test ground truth is not publicly available. However, this is not an issue as the train dataset is actually never used for training.
+NOTICE! This MOT16 evaluation is performed on the train split, NOT the test split, as the test ground truth is not publicly available. However, this is not an issue as the train dataset is actually never used for training. Moreover, our detector is a modest Yolov5m
+trained on the CrowdHuman dataset.
 
 | Method  | HOTA(↑) | IDF1(↑) | MOTA(↑) | AssA(↑) | DetA(↑) | IDs(↓) | FPS(↑)
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |

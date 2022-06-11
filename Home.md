@@ -1,6 +1,6 @@
 Welcome to the [Yolov5_StrongSORT_OSNet](https://github.com/mikel-brostrom/Yolov5_StrongSORT_OSNet) wiki! Here you'll find useful tutorials, and the current repo status.
 
-# Tutorials
+# Resources
 
 
 ***

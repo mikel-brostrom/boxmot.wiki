@@ -6,7 +6,9 @@ Welcome to the [Yolov5_StrongSORT_OSNet](https://github.com/mikel-brostrom/Yolov
 ***
 
 
-* [Yolov5 DeepSort Pytorch Evaluation](https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch/wiki/Evaluation)
+* [Yolov5 StrongSort OSNet Evaluation on MOT16](https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch/wiki/Evaluation)
+* [Yolov5 StrongSort OSNet ablation study for MOT16](https://github.com/mikel-brostrom/Yolov5_StrongSORT_OSNet/wiki/Yolov5DeepSORTwithOSNet-vs-Yolov5StrongSORTwithOSNet-ablation-study-on-MOT16)
+
 
 # Status
 

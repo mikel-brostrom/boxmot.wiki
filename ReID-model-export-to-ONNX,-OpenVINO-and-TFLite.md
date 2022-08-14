@@ -6,5 +6,5 @@ python reid_export.py --weights /path/to/your/model.pt --include torchscript, on
 
 This script takes in a PT model and converts it the selected frameworks. For TFLite export the pipeline looks as follows ONNX --> OpenVINO --> TFLite
 
-We do not support dynamic model inputs at the moment for ReID models, due to issues going from OpenVINO to TFLite. We have issues at the moment exporting the OSNet models to TFLite.
+We do not support dynamic model inputs at the moment for ReID models, due to issues going from OpenVINO to TFLite.
 

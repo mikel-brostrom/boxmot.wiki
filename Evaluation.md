@@ -5,7 +5,7 @@
 2. Run the evaluation script
 
 ```bash
-./MOT16_eval/eval.sh  
+python val.py
 ```
 
 ## Obtained metrics

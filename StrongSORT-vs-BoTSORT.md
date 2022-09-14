@@ -15,6 +15,8 @@ FPS: 20
 
 ## Yolov5 BoTSORT
 
+Used parameters for BoTSORT can be found [here](https://github.com/NirAharon/BoT-SORT/blob/main/tools/track_yolov7.py):
+
 ```python
 HOTA: StrongSORT                   HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
 COMBINED                           51.829    49.666    54.531    53.306    77.404    59.988    77.309    82.471    53.839    66.02     77.943    51.457 

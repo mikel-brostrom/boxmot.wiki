@@ -13,7 +13,7 @@ COMBINED                           66.889    58.056    78.893    64098     46309
 
 FPS: 20
 
-## Yolov5 BoTSORT (no camera motion compensation, the implemented ones (ecc and orb) are to expensive computationally for real-time applications)
+## Yolov5 BoTSORT (no camera motion compensation, the implemented ones: ecc and orb, are to expensive computationally for real-time applications)
 
 Used parameters for BoTSORT can be found [here](https://github.com/NirAharon/BoT-SORT/blob/main/tools/track_yolov7.py):
 

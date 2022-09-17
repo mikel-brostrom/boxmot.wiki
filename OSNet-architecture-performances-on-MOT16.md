@@ -1,4 +1,4 @@
-| Method  | HOTA(↑) | MOTA(↑) | IDF1(↑) |
+| weights | HOTA(↑) | MOTA(↑) | IDF1(↑) |
 | ----------- | ----------- | ----------- | ----------- | 
 osnet_ibn_x1_0_msmt17.pt (for cross-domain re-ID)   | 52.211 | 59.665 | 65.737 |
 osnetx0_25_market1501.pt   | 52.368 | 59.964 | 66.327 |

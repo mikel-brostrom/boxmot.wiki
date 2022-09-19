@@ -11,7 +11,7 @@ Identity: StrongSORT               IDF1      IDR       IDP       IDTP      IDFN 
 COMBINED                           68.563    59.907    80.142    66142     44265     16389
 ```
 
-FPS: 20
+FPS: ~20
 
 ## Yolov5 BoTSORT (no camera motion compensation, the implemented ones: ecc and orb, are too expensive computationally for real-time applications)
 
@@ -27,7 +27,7 @@ COMBINED                           60.993    79.48     61.52     68.097    91.19
 Identity: BoTSORT                  IDF1      IDR       IDP       IDTP      IDFN      IDFP       
 COMBINED                           66.54     58.114    77.823    64162     46245     18284  
 ```
-FPS: 3
+FPS: ~3
 
 ## Yolov5 OCSORT
 
@@ -41,7 +41,7 @@ COMBINED                           58.989    80.012    59.325    64.059    93.11
 Identity: BoTSORT                  IDF1      IDR       IDP       IDTP      IDFN      IDFP       
 COMBINED                           63.835    53.874    78.313    59481     50926     16472
 ```
-FPS: 300
+FPS: ~300
 
 
 ## Yolov5 OCSORT (byte association)
@@ -56,4 +56,4 @@ COMBINED                           56.118    80.656    56.419    59.429    95.18
 Identity: BoTSORT                  IDF1      IDR       IDP       IDTP      IDFN      IDFP       
 COMBINED                           63.602    51.657    82.732    57033     53374     11904
 ```
-FPS: 300
+FPS: ~300

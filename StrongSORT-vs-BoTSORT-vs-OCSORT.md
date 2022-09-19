@@ -28,3 +28,17 @@ Identity: BoTSORT                  IDF1      IDR       IDP       IDTP      IDFN 
 COMBINED                           66.54     58.114    77.823    64162     46245     18284  
 ```
 FPS: 3
+
+## Yolov5 OCSORT
+
+```python
+HOTA: BoTSORT                      HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           50.958    49.483    52.937    53.163    77.279    58.823    74.881    82.424    52.97     65.208    77.743    50.695
+
+CLEAR: BoTSORT                     MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag          
+COMBINED                           58.989    80.012    59.325    64.059    93.118    29.594    46.035    24.371    46.185    70726     39681     5227      371       153       238       126       1341
+
+Identity: BoTSORT                  IDF1      IDR       IDP       IDTP      IDFN      IDFP       
+COMBINED                           63.835    53.874    78.313    59481     50926     16472
+```
+FPS: 300

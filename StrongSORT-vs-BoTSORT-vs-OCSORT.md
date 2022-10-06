@@ -1,4 +1,4 @@
-## Yolov5 StrongSORT
+## Yolov5 StrongSORT W appearance descriptor
 
 ```python
 HOTA: StrongSORT                   HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
@@ -12,6 +12,19 @@ COMBINED                           68.563    59.907    80.142    66142     44265
 ```
 
 FPS: ~20
+
+## Yolov5 StrongSORT W/O appearance descriptor
+
+```python
+HOTA: exp329-pedestrian            HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           45.365    48.845    42.764    54.334    73.042    47.554    69.038    81.842    48.045    58.226    76.172    44.352    
+
+CLEAR: exp329-pedestrian           MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag      
+COMBINED                           54.196    79.226    56.78     65.584    88.165    29.787    49.903    20.309    40.572    72409     37998     9720      2853      154       258       105       3162      
+
+Identity: exp329-pedestrian        IDF1      IDR       IDP       IDTP      IDFN      IDFP      
+COMBINED                           54.051    47.129    63.356    52034     58373     30095     
+```
 
 ## Yolov5 BoTSORT (no camera motion compensation, the implemented ones: ecc and orb, are too expensive computationally for real-time applications)
 

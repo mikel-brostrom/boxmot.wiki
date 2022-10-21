@@ -45,14 +45,14 @@ FPS: ~3
 ## Yolov5 OCSORT
 
 ```python
-HOTA: BoTSORT                      HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
-COMBINED                           50.958    49.483    52.937    53.163    77.279    58.823    74.881    82.424    52.97     65.208    77.743    50.695
+HOTA: OCOSRT                      HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
+COMBINED                           51.926    49.759    54.64     53.641    76.892    59.657    77.726    82.359    54.063    66.619    77.594    51.692
 
-CLEAR: BoTSORT                     MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag          
-COMBINED                           58.989    80.012    59.325    64.059    93.118    29.594    46.035    24.371    46.185    70726     39681     5227      371       153       238       126       1341
+CLEAR: OCSORT                     MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag          
+COMBINED                           59.041    79.966    59.44     64.601    92.602    29.787    47.776    22.437    46.099    71324     39083     5698      441       154       247       116       1448
 
-Identity: BoTSORT                  IDF1      IDR       IDP       IDTP      IDFN      IDFP       
-COMBINED                           63.835    53.874    78.313    59481     50926     16472
+Identity: OCSORT                  IDF1      IDR       IDP       IDTP      IDFN      IDFP       
+COMBINED                           65.165    55.313    79.288    61069     49338     15953
 ```
 FPS: ~300
 
@@ -60,13 +60,13 @@ FPS: ~300
 ## Yolov5 OCSORT (byte association)
 
 ```python
-HOTA: BoTSORT                      HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
+HOTA: OCSORT                      HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
 COMBINED                           50.527    46.606    55.153    49.356    79.046    59.831    78.505    82.974    52.112    63.625    78.856    50.172
 
-CLEAR: BoTSORT                     MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag          
+CLEAR: OCSORT                     MOTA      MOTP      MODA      CLR_Re    CLR_Pr    MTR       PTR       MLR       sMOTA     CLR_TP    CLR_FN    CLR_FP    IDSW      MT        PT        ML        Frag          
 COMBINED                           56.118    80.656    56.419    59.429    95.18     25.532    43.714    30.754    44.622    65614     44793     3323      333       132       226       159       1267      
 
-Identity: BoTSORT                  IDF1      IDR       IDP       IDTP      IDFN      IDFP       
+Identity: OCSORT                  IDF1      IDR       IDP       IDTP      IDFN      IDFP       
 COMBINED                           63.602    51.657    82.732    57033     53374     11904
 ```
 FPS: ~300

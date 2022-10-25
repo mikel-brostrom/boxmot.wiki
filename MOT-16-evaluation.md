@@ -5,7 +5,7 @@
 2. Run the evaluation script
 
 ```bash
-python val.py
+python val.py --benchmark MOT16 --tracking-method strongsort
 ```
 
 ## Obtained metrics

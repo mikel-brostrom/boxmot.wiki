@@ -1,3 +1,14 @@
+## How to evaluate
+
+1. Download [this model](https://drive.google.com/file/d/1gglIwqxaH2iTvy6lZlXuAcMpd_U0GCUb/view), trained on the crowd-human-dataset, and place it under Yolov5_StrongSORT_Pytorch/yolov5/weights/
+
+2. Run the evaluation script
+
+```bash
+python val.py --benchmark MOT17 --tracking-method strongsort
+                                                  ocsort
+```
+
 ## Yolov5 StrongSORT OSNet
 
 ```

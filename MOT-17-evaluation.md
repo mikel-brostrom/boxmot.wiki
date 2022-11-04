@@ -1,15 +1,16 @@
 ## How to evaluate
 
-1. Download [this model](https://drive.google.com/file/d/1gglIwqxaH2iTvy6lZlXuAcMpd_U0GCUb/view), trained on the crowd-human-dataset, and place it under Yolov5_StrongSORT_Pytorch/yolov5/weights/
+1. Place you people model under `Yolov5_StrongSORT_Pytorch/weights/<my_people_weights>`. Notice that people should be class 0!
 
 2. Run the evaluation script
 
 ```bash
-python val.py --benchmark MOT17 --tracking-method strongsort
-                                                  ocsort
+python val.py --yolo-weights <my_people_weights> --benchmark MOT17 --tracking-method strongsort
+                                                                                     ocsort
+                                                                                     bytetrack
 ```
 
-## Yolov5 StrongSORT OSNet
+## Yolov5 StrongSORT OSNet (private detector)
 
 ```
 HOTA: exp350-pedestrian            HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
@@ -49,7 +50,7 @@ MOT17-13-sso                       7514      11642     132       110
 COMBINED                           74305     93716     676       484
 ```
 
-## Yolov5 OCSORT
+## Yolov5 OCSORT (private detector)
 
 ```
 HOTA: exp351-pedestrian            HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)
@@ -89,7 +90,7 @@ MOT17-13-oc                        6737      11642     117       110
 COMBINED                           70003     93716     682       484
 ```
 
-## Yolov5 ByteTrack
+## Yolov5 ByteTrack (private detector)
 
 ```
 HOTA: exp35-pedestrian             HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      RHOTA     HOTA(0)   LocA(0)   HOTALocA(0)

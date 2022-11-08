@@ -16,9 +16,7 @@ MOTCUSTOM-test
 │   │   ├── gt
 │   │   └── gt.txt
 │   └── seqinfo.ini
-.
-.
-.
+...
 └── MOTCUSTOM-0N
 ```
 
@@ -52,9 +50,7 @@ test
 ├── MOTCUSTOM-02
 │   └── MOTCUSTOM-02
 │       └── vid.mp4  # you can also split the video into individual frames and place them here
-.
-.
-.
+...
 └── MOTCUSTOM-0N
 ```
 

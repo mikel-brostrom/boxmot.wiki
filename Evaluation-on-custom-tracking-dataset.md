@@ -72,4 +72,13 @@ Add the names to the sequences in your dataset there:
 MOTCUSTOM-01
 MOTCUSTOM-02
 ...
+MOTCUSTOM-0N
+```
+
+4. Now everything is setup for custom dataset evaluation
+
+```bash
+python val.py --yolo-weights <my_people_weights> --benchmark MOTCUSTOM --tracking-method strongsort
+                                                                                         ocsort
+                                                                                         bytetrack
 ```

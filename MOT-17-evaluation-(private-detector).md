@@ -1,4 +1,4 @@
-## How to evaluate
+## How to evaluate on MOT16, MOT17, MOT20
 
 1. Place you people model under `Yolov5_StrongSORT_Pytorch/weights/<my_people_weights>`. Notice that people should be class 0!
 

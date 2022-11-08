@@ -48,10 +48,10 @@ Following the standard MOT structure
 test
 ├── MOTCUSTOM-01
 │   └── MOTCUSTOM-01
-│       └── vid.mp4  # you can also split the video in individual frames and place them here
+│       └── vid.mp4  # you can also split the video into individual frames and place them here
 ├── MOTCUSTOM-02
 │   └── MOTCUSTOM-02
-│       └── vid.mp4  # you can also split the video in individual frames and place them here
+│       └── vid.mp4  # you can also split the video into individual frames and place them here
 .
 .
 .

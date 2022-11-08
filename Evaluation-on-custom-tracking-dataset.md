@@ -58,13 +58,11 @@ test
 └── MOTCUSTOM-0N
 ```
 
-3. Add the sequences that you dataset is comprised on under
+3. Add the sequences that you dataset is comprised of in a `.txt` file
 
 ```
-Yolov5_StrongSORT_OSNet/val_utils/data/gt/mot_challenge/seqmaps
+Yolov5_StrongSORT_OSNet/val_utils/data/gt/mot_challenge/seqmaps/MOTCUSTOM-test.txt
 ```
-
-Let's call it `MOTCUSTOM-test.txt`
 
 Add the names to the sequences in your dataset there:
 
@@ -78,7 +76,7 @@ MOTCUSTOM-0N
 4. Now everything is setup for custom dataset evaluation
 
 ```bash
-python val.py --yolo-weights <my_people_weights> --benchmark MOTCUSTOM --tracking-method strongsort
-                                                                                         ocsort
-                                                                                         bytetrack
+python val.py --yolo-weights <my_people_weights> --benchmark MOTCUSTOM --split test --tracking-method strongsort
+                                                                                                      ocsort
+                                                                                                      bytetrack
 ```

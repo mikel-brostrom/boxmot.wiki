@@ -66,7 +66,8 @@ Yolov5_StrongSORT_OSNet/val_utils/data/gt/mot_challenge/seqmaps/MOTCUSTOM-test.t
 
 Add the names to the sequences in your dataset there:
 
-```name
+```
+name
 MOTCUSTOM-01
 MOTCUSTOM-02
 ...

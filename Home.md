@@ -16,5 +16,5 @@ CI CPU testing
 
 <a href="https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch/actions"><img src="https://github.com/mikel-brostrom/Yolov5_DeepSort_Pytorch/workflows/CI%20CPU%20testing/badge.svg" alt="CI CPU testing"></a>
 
-If this badge is green, all [Yolov5_StrongSORT_OSNet GitHub Actions](https://github.com/mikel-brostrom/Yolov5_StrongSORT_OSNet/actions) Continuous Integration (CI) tests are currently passing. CI tests verify correct operation of Yolov5_StrongSORT_OSNet track ([track.py](https://github.com/mikel-brostrom/Yolov5_StrongSORT_OSNet/blob/master/track.py)).
+If this badge is green, all [Yolov5_StrongSORT_OSNet GitHub Actions](https://github.com/mikel-brostrom/Yolov5_StrongSORT_OSNet/actions) Continuous Integration (CI) tests are currently passing. CI tests verify correct operation of Yolov5_StrongSORT_OSNet [track.py](https://github.com/mikel-brostrom/Yolov5_StrongSORT_OSNet/blob/master/track.py) and [reid_export.py](https://github.com/mikel-brostrom/Yolov5_StrongSORT_OSNet/blob/master/reid_expor.py).
 

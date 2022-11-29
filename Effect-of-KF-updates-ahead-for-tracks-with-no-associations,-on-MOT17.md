@@ -1,6 +1,6 @@
 KF PREDS & UPDATES AHEAD FOR TRACKS WITH NO ASSOCIATIONS | HOTA(↑) | MOTA(↑) | IDF1(↑)
 -- | -- | -- | --
-As many as the tracks maximum life | 52.211 | 59.665 | 65.737
+As many as the track's maximum life | 52.211 | 59.665 | 65.737
 3 | 56.943 | 63.963 | 72.759
 5 | 56.946 | 63.983 | 72.775 
 **7** | 57.104 |  64.042 | 73 

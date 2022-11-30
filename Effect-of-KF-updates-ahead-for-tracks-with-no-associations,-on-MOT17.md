@@ -19,9 +19,9 @@ IDF1: 73 (+0.456)
 
 ## Effect of KF updates ahead for: tracks with no associations + no detections, on MOT17 (only seq with no detections is MOT17-05, with a small MOTA boost but lower IDF1)
 
-HOTA: 57.071 (+0.252)
+HOTA: 57.071
 
-MOTA: 64.051 (+0.109)
+MOTA: 64.051
 
-IDF1: 72.892 (+0.456)
+IDF1: 72.892
 

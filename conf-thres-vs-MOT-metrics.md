@@ -81,6 +81,8 @@ COMBINED                           71556     93716     812       484
 ```
 
 
+
+
 # Yolov5m | conf-thres=0.5
 
 ```
@@ -160,3 +162,7 @@ MOT17-11-FRCNN                     6209      9436      69        75
 MOT17-13-FRCNN                     2657      11642     65        110       
 COMBINED                           38478     93716     418       484
 ```
+
+![main_mot_metrics_vs_conf_thres](https://user-images.githubusercontent.com/18719680/207556201-3fb0c846-3493-4000-bd78-8e3654c13b88.png)
+
+Different metrics peak differently for different conf-thres values, but the general guideline is that you should be aiming for maximum HOTA for best tracking results. In order to understand this you need some MOT metric background: MOTA and IDF1 overemphasize detection and association respectively. HOTA explicitly measures both types of errors and combines these in a balanced way. HOTA also incorporates measuring the localization accuracy of tracking results which isn’t present in either MOTA or IDF1.

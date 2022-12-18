@@ -1,4 +1,4 @@
-# Masked crops
+# Yolov5m-seg masked crops
 
 ```bash
 HOTA: exp254-pedestrian            HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
@@ -38,7 +38,7 @@ MOT17-13-FRCNN                     5226      11642     113       110
 COMBINED                           58071     93716     722       484
 ```
 
-Regular crops
+# Yolov5m-seg regular crops
 
 ```
 HOTA: exp256-pedestrian            HOTA      DetA      AssA      DetRe     DetPr     AssRe     AssPr     LocA      OWTA      HOTA(0)   LocA(0)   HOTALocA(0)
@@ -78,4 +78,12 @@ MOT17-13-FRCNN                     5206      11642     121       110
 COMBINED                           58036     93716     747       484
 ```
 
-Boosts on all metrics. More noticeably for IDF1. On the downside inferences is much slower
+# Yolov5m regular crops
+
+```
+
+```
+
+# Conclusion
+
+Boosts on all metrics. More noticeably for IDF1. No noticeable slowdown after masking effectivization

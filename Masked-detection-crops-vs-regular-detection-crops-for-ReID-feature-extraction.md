@@ -121,5 +121,5 @@ COMBINED                           60095     93716     789       484
 # Conclusion
 
 * Boosts on all metrics for segmentation models. HOTA (+0.095) MOTA (+0.098) IDF1 (+0.507)
-* Detection only models are better models than segmentation models
+* Detection only models are better models than segmentation models for tracking
 * No noticeable slowdown after masking effectivization

@@ -120,4 +120,6 @@ COMBINED                           60095     93716     789       484
 
 # Conclusion
 
-Boosts on all metrics. More noticeably for IDF1. No noticeable slowdown after masking effectivization
+* Boosts on all metrics for segmentation models
+* Detection only models are better models than segmentation models
+* No noticeable slowdown after masking effectivization

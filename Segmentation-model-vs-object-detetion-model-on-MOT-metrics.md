@@ -81,7 +81,9 @@ COMBINED                           59218     93716     397       484
 # Conclusion:
 
 HOTA -5.907
+
 MOTA -1.295
+
 IDF1 -9.834
 
 All metric take large hits. Only use segmentation models if segmentations when tracking are absolutely needed.

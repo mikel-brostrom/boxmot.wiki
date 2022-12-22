@@ -83,7 +83,7 @@ COMBINED                           58036     93716     747       484
 * Boosts on all metrics for segmentation models. HOTA (+0.095) MOTA (+0.098) IDF1 (+0.507)
 * No noticeable slowdown after masking effectivization
 
-# Example crops with masking
+# Example crops with masking fed to ReID models
 
 ![Screenshot from 2022-12-18 23-22-56](https://user-images.githubusercontent.com/18719680/208322533-7c77afb0-a6a7-4693-b228-054019416bb3.png)
 ![Screenshot from 2022-12-18 23-23-17](https://user-images.githubusercontent.com/18719680/208322529-4a9534e5-1ff5-460f-b0a5-3081b958571b.png)

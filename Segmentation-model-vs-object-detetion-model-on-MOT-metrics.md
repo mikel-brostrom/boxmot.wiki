@@ -86,4 +86,4 @@ MOTA -0.415
 
 IDF1 -0.862
 
-Results are very similar on all main MOT metrics. Seg models are in average 5 times as slow.
+Results are very similar on all main MOT metrics, a bit worse for the seg model as can be sen above. Seg models are in average 5 times as slow.

@@ -80,10 +80,10 @@ COMBINED                           58071     93716     722       484
 
 # Conclusion:
 
-HOTA -5.907
+HOTA -0.717
 
-MOTA -1.295
+MOTA -0.415 
 
-IDF1 -9.834
+IDF1 -0.862
 
-All metric take large hits. Only use segmentation models if segmentations when tracking are absolutely needed.
+Results are very similar on all main MOT metrics. Seg models are in average 5 times as slow.

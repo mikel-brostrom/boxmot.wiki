@@ -1,4 +1,4 @@
-There seems to be large discrepancies between the first and second half of MOT17 given the performance decrease on all main metric.
+There seems to be large discrepancies between the first and second half of MOT17 given the performance decrease on all main metrics.
 
 
 # Evaluation of evolved hparams on first half on MOT17

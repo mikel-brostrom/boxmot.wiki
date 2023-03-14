@@ -45,3 +45,5 @@ python val.py --yolo-weights <my_custom_weights> --benchmark MOTCUSTOM --split t
                                                                                                       ocsort
                                                                                                       bytetrack
 ```
+
+By default all sequences in `test` v `train` will be taken into consideration for evaluation

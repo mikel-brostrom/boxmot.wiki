@@ -41,7 +41,7 @@ where `seqLength` is the number of frames in the `img1` of that sequence folder
 4. Now everything is setup for custom dataset evaluation
 
 ```bash
-python val.py --yolo-weights <my_people_weights> --benchmark MOTCUSTOM --split test --tracking-method strongsort
+python val.py --yolo-weights <my_custom_weights> --benchmark MOTCUSTOM --split test --tracking-method strongsort
                                                                                                       ocsort
                                                                                                       bytetrack
 ```

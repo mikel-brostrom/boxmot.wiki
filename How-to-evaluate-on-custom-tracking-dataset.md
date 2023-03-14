@@ -1,13 +1,19 @@
-1. Create the GT folder under
+1. Create your custom dataset folder under:
 
 ```
-Yolov5_StrongSORT_OSNet/val_utils/data/gt/mot_challenge/MOTCUSTOM-test
+yolov8_tracking/val_utils/data/MOTCUSTOM
 ```
 
 Following the standard MOT structure
 
 ```
-MOTCUSTOM-test
+MOTCUSTOM
+├──test
+│
+│
+│
+│
+│
 ├── MOTCUSTOM-01
 │   ├── gt
 │   │   └── gt.txt

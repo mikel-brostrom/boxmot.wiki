@@ -1,3 +1,5 @@
+0. Run `val.py` once in order to download the evaluation tools
+
 1. Create your custom dataset folder under:
 
 ```

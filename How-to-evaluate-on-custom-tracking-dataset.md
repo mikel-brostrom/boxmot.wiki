@@ -43,9 +43,17 @@ where `seqLength` is the number of frames in the `img1` of that sequence folder
 4. Now everything is setup for custom dataset evaluation
 
 ```bash
-python val.py --yolo-weights <my_custom_weights> --benchmark MOTCUSTOM --split test --tracking-method strongsort
-                                                                                                      ocsort
-                                                                                                      bytetrack
+python val.py --yolo-model <my_custom_weights> --benchmark MOTCUSTOM --split test --tracking-method strongsort
+                                                                                                    ocsort
+                                                                                                    bytetrack
 ```
 
 By default all sequences in `test` v `train` will be taken into consideration for evaluation
+
+5. Evaluate on existing results
+
+```bash
+python val.py --eval-existing --project runs/val --name exp --benchmark MOTCUSTOM --split test --tracking-method strongsort
+```
+
+This will evaluate the results under runs/val/exp/labels on you custom MOTCUSTOM dataset

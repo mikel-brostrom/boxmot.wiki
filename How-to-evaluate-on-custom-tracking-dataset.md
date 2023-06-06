@@ -57,3 +57,8 @@ python val.py --eval-existing --project runs/val --name exp --benchmark MOTCUSTO
 ```
 
 This will evaluate the results under runs/val/exp/labels on you custom MOTCUSTOM dataset
+
+6. **NOTE** If you are evaluating on a multi-class dataset, these values in trackeval have to be set accordingly:
+- https://github.com/JonathonLuiten/TrackEval/blob/12c8791b303e0a0b50f753af204249e622d0281a/trackeval/datasets/mot_challenge_2d_box.py#L71
+- https://github.com/JonathonLuiten/TrackEval/blob/12c8791b303e0a0b50f753af204249e622d0281a/trackeval/datasets/mot_challenge_2d_box.py#L72-L73
+- https://github.com/JonathonLuiten/TrackEval/blob/12c8791b303e0a0b50f753af204249e622d0281a/trackeval/datasets/mot_challenge_2d_box.py#LL76C14-L76C36

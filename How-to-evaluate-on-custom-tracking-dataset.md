@@ -62,3 +62,4 @@ This will evaluate the results under runs/val/exp/labels on you custom MOTCUSTOM
 - https://github.com/JonathonLuiten/TrackEval/blob/12c8791b303e0a0b50f753af204249e622d0281a/trackeval/datasets/mot_challenge_2d_box.py#L71
 - https://github.com/JonathonLuiten/TrackEval/blob/12c8791b303e0a0b50f753af204249e622d0281a/trackeval/datasets/mot_challenge_2d_box.py#L72-L73
 - https://github.com/JonathonLuiten/TrackEval/blob/12c8791b303e0a0b50f753af204249e622d0281a/trackeval/datasets/mot_challenge_2d_box.py#LL76C14-L76C36
+- Don't forget to change the classes to evaluate: https://github.com/mikel-brostrom/yolo_tracking/blob/1e266d982c84620e0f8319df7b7f5233292132ae/examples/val.py#L204

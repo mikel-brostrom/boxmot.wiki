@@ -1,4 +1,4 @@
-Impact of [Selective Mechanism for Feature Extraction](https://github.com/mikel-brostrom/boxmot/issues/1620#top) on StrongSORT Performance and Tracking Efficiency. Provided by [@emirhanbayar](https://github.com/emirhanbayar)
+# Impact of [Selective Mechanism for Feature Extraction](https://github.com/mikel-brostrom/boxmot/issues/1620#top) on StrongSORT Performance
 
 | Configuration                     | HOTA   | MOTA   | IDF1   | IDSW | AssA  | DetA  |
 |-----------------------------------|--------|--------|--------|------|-------|-------|
@@ -10,6 +10,7 @@ Impact of [Selective Mechanism for Feature Extraction](https://github.com/mikel-
 | Fast-StrongSORT (iou_threshold=0.4)| 68.249 | 76.656 | 80.856 | 171  | 71.636| 65.536|
 | Fast-StrongSORT (iou_threshold=0.5)| 67.741 | 76.617 | 79.996 | 203  | 70.560| 65.550|
 
+# Impact of [Selective Mechanism for Feature Extraction](https://github.com/mikel-brostrom/boxmot/issues/1620#top) on StrongSORT Tracking Efficiency. 
 
 | Configuration                     | FPS (osnet_x1 GTX1650) | FPS (mobilenetv2_x1_0 GTX1650) | FPS (osnet_x0_25 CPU) | FPS (osnet_x1 T4) |
 |-----------------------------------|------------------------|--------------------------------|------------------------|-------------------|
@@ -20,3 +21,5 @@ Impact of [Selective Mechanism for Feature Extraction](https://github.com/mikel-
 | Fast-StrongSORT (iou_threshold=0.3)| 6.42                   | 6.11                           | 2.94                   | 8.32              |
 | Fast-StrongSORT (iou_threshold=0.4)| 6.84                   | 6.34                           | 3.64                   | 8.80              |
 | Fast-StrongSORT (iou_threshold=0.5)| 7.23                   | 6.57                           | 4.51                   | 9.22              |
+
+All results provided by [@emirhanbayar](https://github.com/emirhanbayar)

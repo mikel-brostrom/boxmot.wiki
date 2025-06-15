@@ -12,8 +12,8 @@ I added this when generating MOT results:
 
 The performance went from 
 
-{"HOTA": 69.25, "AssA": 73.859, "AssRe": 77.49, "MOTA": 75.908, "IDSW": 159, "IDF1": 83.199, "IDs": 443}
+`{"HOTA": 69.25, "AssA": 73.859, "AssRe": 77.49, "MOTA": 75.908, "IDSW": 159, "IDF1": 83.199, "IDs": 443}`
 
 to
 
-{"HOTA": 64.851, "AssA": 70.912, "AssRe": 75.43, "MOTA": 65.181, "IDSW": 145, "IDF1": 77.379, "IDs": 444}
+`{"HOTA": 64.851, "AssA": 70.912, "AssRe": 75.43, "MOTA": 65.181, "IDSW": 145, "IDF1": 77.379, "IDs": 444}`

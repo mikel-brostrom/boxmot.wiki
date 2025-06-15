@@ -14,7 +14,7 @@ date                        2025-06-15_10-34-29
 time_this_iter_s                      12.906265
 time_total_s                          12.906265
 pid                                       92287
-hostname                         CSEGOTWW2N7QC7
+hostname                                      x
 node_ip                               127.0.0.1
 time_since_restore                    12.906265
 iterations_since_restore                      1
@@ -47,7 +47,7 @@ date                          2025-06-14_13-17-53
 time_this_iter_s                        45.618556
 time_total_s                            45.618556
 pid                                         37307
-hostname                           CSEGOTWW2N7QC7
+hostname                                        x
 node_ip                                 127.0.0.1
 time_since_restore                      45.618556
 iterations_since_restore                        1
@@ -88,7 +88,7 @@ date                        2025-06-14_16-34-11
 time_this_iter_s                      21.456108
 time_total_s                          21.456108
 pid                                       75798
-hostname                         CSEGOTWW2N7QC7
+hostname                                      x
 node_ip                               127.0.0.1
 time_since_restore                    21.456108
 iterations_since_restore                      1
@@ -119,7 +119,7 @@ date                        2025-06-15_01-43-03
 time_this_iter_s                      21.679883
 time_total_s                          21.679883
 pid                                       44696
-hostname                         CSEGOTWW2N7QC7
+hostname                                      x
 node_ip                               127.0.0.1
 time_since_restore                    21.679883
 iterations_since_restore                      1

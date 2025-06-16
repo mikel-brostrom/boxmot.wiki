@@ -1,6 +1,6 @@
 OCSORT
 
-```
+```bash
 Best trial by 'HOTA' (max):
 HOTA                                     67.519
 MOTA                                     77.007
@@ -34,7 +34,7 @@ run_number                                  117
 
 BoostTrack
 
-```
+```bash
 HOTA                                       69.764
 MOTA                                       76.708
 IDF1                                       83.659
@@ -75,7 +75,7 @@ run_number                                    157
 
 BoTSORT
 
-```
+```bash
 HOTA                                     70.074
 MOTA                                     78.113
 IDF1                                     82.869
@@ -106,7 +106,7 @@ run_number                                  144
 
 ByteTrack
 
-```
+```bash
 HOTA                                      67.87
 MOTA                                     77.784
 IDF1                                     79.691
@@ -129,5 +129,37 @@ config/track_buffer                   41.090446
 config/match_thresh                    0.894964
 config/frame_rate                     27.287045
 logdir                                 728d3e45
+run_number                                  112
+```
+
+StrongSORT
+
+```bash
+Best trial by 'HOTA' (max):
+HOTA                                      68.91
+MOTA                                     76.923
+IDF1                                     81.515
+timestamp                            1750021102
+checkpoint_dir_name                        None
+done                                      False
+training_iteration                            1
+trial_id                               f1e305a8
+date                        2025-06-15_22-58-22
+time_this_iter_s                      69.037501
+time_total_s                          69.037501
+pid                                       64193
+hostname                         CSEGOTWW2N7QC7
+node_ip                               127.0.0.1
+time_since_restore                    69.037501
+iterations_since_restore                      1
+config/min_conf                         0.45697
+config/ema_alpha                       0.838461
+config/max_cos_dist                    0.395693
+config/max_iou_dist                    0.683615
+config/max_age                               38
+config/n_init                                 1
+config/mc_lambda                       0.975373
+config/nn_budget                            100
+logdir                                 f1e305a8
 run_number                                  112
 ```

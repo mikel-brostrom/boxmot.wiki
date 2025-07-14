@@ -31,6 +31,7 @@
 - [Image size effect on MOT17](https://github.com/mikel-brostrom/boxmot/wiki/Effect-of-passing-full-image-input-vs-1280-re-scaled-to-StrongSORT-on-MOT17
 )
 - [Confidence threshold vs MOT16 metrics](https://github.com/mikel-brostrom/boxmot/wiki/conf-thres-vs-MOT-metrics)
+- [Ultralytics' seg model vs det on MOT17](https://github.com/mikel-brostrom/boxmot/wiki/Segmentation-model-vs-object-detetion-model-on-MOT-metrics)
 
 
 

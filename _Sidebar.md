@@ -5,7 +5,9 @@
 - [API Reference](API-Reference)
 - [FAQ](FAQ)
 
-## Advanced
+## Experiments
 
-- [Architecture](Architecture)
+### 2025
+
+- [LMBN feature selection effect on MOT17](https://github.com/mikel-brostrom/boxmot/wiki/LMBN-feature-selection-effect-on-MOT17-metrics)
 - [Deployment Guide](Deployment-Guide)

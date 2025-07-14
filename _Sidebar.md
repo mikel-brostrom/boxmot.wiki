@@ -7,6 +7,7 @@
 
 ## Experiments
 
+
 ### 2025
 
 - [LMBN feature selection effect on MOT17](https://github.com/mikel-brostrom/boxmot/wiki/LMBN-feature-selection-effect-on-MOT17-metrics)
@@ -14,9 +15,13 @@
 - [BoostTrack warp mode effects on MOT17](https://github.com/mikel-brostrom/boxmot/wiki/BoostTrack-warp-mode-experiments)
 - [Clip out of image detections](https://github.com/mikel-brostrom/boxmot/wiki/Clip-out-of-image-detections)
 
+
 ### 2024
 - [Impact of selective mechanism on MOT17](https://github.com/mikel-brostrom/boxmot/wiki/Impact-of-Selective-Mechanism-for-Feature-Extraction)
 
+
+### 2023 
+- [BoxMOT architecture diagram](https://github.com/mikel-brostrom/boxmot/wiki/Basic-BoxMOT-architecture-diagram)
 
 
 ### 2022
@@ -25,6 +30,7 @@
 - [Masked detections by segmentation vs regular detections](https://github.com/mikel-brostrom/boxmot/wiki/Masked-detection-crops-vs-regular-detection-crops-for-ReID-feature-extraction)
 - [Image size effect on MOT17](https://github.com/mikel-brostrom/boxmot/wiki/Effect-of-passing-full-image-input-vs-1280-re-scaled-to-StrongSORT-on-MOT17
 )
+- [Confidence threshold vs MOT16 metrics](https://github.com/mikel-brostrom/boxmot/wiki/conf-thres-vs-MOT-metrics)
 
 
 

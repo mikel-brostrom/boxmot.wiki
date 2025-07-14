@@ -12,8 +12,7 @@
 - [LMBN feature selection effect on MOT17](https://github.com/mikel-brostrom/boxmot/wiki/LMBN-feature-selection-effect-on-MOT17-metrics)
 - [200 trial evolution results on MOT17](https://github.com/mikel-brostrom/boxmot/wiki/Best-results-after-200-evolution-trials-on-each-tracker)
 - [BoostTrack warp mode effects on MOT17](https://github.com/mikel-brostrom/boxmot/wiki/BoostTrack-warp-mode-experiments)
-- [Clip out of image detections](https://github.com/mikel-brostrom/boxmot/wiki/Clip-out-of-image-detections
-s)
+- [Clip out of image detections](https://github.com/mikel-brostrom/boxmot/wiki/Clip-out-of-image-detections)
 
 ### 2024
 - [Impact of selective mechanism on MOT17](https://github.com/mikel-brostrom/boxmot/wiki/Impact-of-Selective-Mechanism-for-Feature-Extraction)

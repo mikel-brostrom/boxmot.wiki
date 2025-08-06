@@ -16,3 +16,7 @@ BOTSORT DEFAULT KF:
 ```bash
 2025-08-06 16:32:51.574 | {"HOTA": 68.888, "AssA": 71.15, "AssRe": 76.626, "MOTA": 78.232, "IDSW": 145, "IDF1": 81.331, "IDs": 371}
 ```
+
+<img width="656" height="50" alt="Screenshot 2025-08-06 at 18 03 02" src="https://github.com/user-attachments/assets/8536089f-ffdc-41d2-a5fe-c00016b625b9" />
+
+Exact MOT17 validation results

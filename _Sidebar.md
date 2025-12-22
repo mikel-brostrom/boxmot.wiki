@@ -1,8 +1,6 @@
 ## Navigation
 
 - [Home](Home)
-- [Getting Started](Getting-Started)
-
 
 ## Experiments
 

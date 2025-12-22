@@ -6,6 +6,8 @@
 
 ## Experiments
 
+### 2026
+- [Postprocessing analysis: GBRB vs GSI](https://github.com/mikel-brostrom/boxmot/wiki/Postprocessing-experiments-GBRC-vs-GSI)
 
 ### 2025
 

@@ -1,4 +1,4 @@
-I added this when generating MOT results:
+I added this when generating YOLOX MOT results:
 
 ```bash
         # clamp boxes to image boundaries (x1, y1, x2, y2)

@@ -272,8 +272,6 @@ INFO     Loading checkpoint from runs/ablation_csl_tinyvit_23m_scientific/0_cont
 INFO     Loading dataset 'market1501' from ./Market-1501-v15.09.15                                                                                    
 INFO     Building model 'csl_tinyvit_23m' with 751 classes                                                                                            
 INFO     Extracting features (3368 query, 15913 gallery)...                                                                                           
-    Extracting:   0%|                                                                                                       | 0/53 [00:00<?, ?batch/s]/Users/mikel.brostrom/boxmot/.venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:1118: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
-  super().__init__(loader)
 INFO     Computing distance matrix and evaluating...                                                                                                  
 INFO     Results on market1501:  mAP=89.00%  R1=95.34%  R5=98.52%  R10=99.05%                                                                         
 INFO     Saved evaluation results to                                                                                                                  
@@ -286,8 +284,6 @@ INFO     Loading checkpoint from runs/ablation_csl_tinyvit_23m_scientific/0_cont
 INFO     Loading dataset 'market1501' from ./Market-1501-v15.09.15                                                                                    
 INFO     Building model 'csl_tinyvit_23m' with 751 classes                                                                                            
 INFO     Extracting features (3368 query, 15913 gallery)...                                                                                           
-    Extracting:   0%|                                                                                                       | 0/53 [00:00<?, ?batch/s]/Users/mikel.brostrom/boxmot/.venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:1118: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
-  super().__init__(loader)
 INFO     Computing distance matrix and evaluating...                                                                                                  
 INFO     Results on market1501:  mAP=88.91%  R1=94.89%  R5=98.34%  R10=98.87%                                                                         
 INFO     Saved evaluation results to                                                                                                                  
@@ -300,8 +296,6 @@ INFO     Loading checkpoint from runs/ablation_csl_tinyvit_23m_scientific/0_cont
 INFO     Loading dataset 'market1501' from ./Market-1501-v15.09.15                                                                                    
 INFO     Building model 'csl_tinyvit_23m' with 751 classes                                                                                            
 INFO     Extracting features (3368 query, 15913 gallery)...                                                                                           
-    Extracting:   0%|                                                                                                       | 0/53 [00:00<?, ?batch/s]/Users/mikel.brostrom/boxmot/.venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:1118: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
-  super().__init__(loader)
 INFO     Computing distance matrix and evaluating...                                                                                                  
 INFO     Results on market1501:  mAP=87.86%  R1=95.01%  R5=98.10%  R10=98.72%                                                                         
 INFO     Saved evaluation results to                                                                                                                  

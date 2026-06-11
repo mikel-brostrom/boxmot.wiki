@@ -1,3 +1,4 @@
+```bash
 ========================================================================
   ALL EXPERIMENTS COMPLETE
   Results in: runs/ablation_csl_tinyvit_23m_head/
@@ -64,3 +65,4 @@ Experiment                             mAP     R1   Δ mAP Best@   Loss   Trip
 │  a_gem_branch_no_headwarm       mAP=88.50%  R1=95.19%
 │  c_branch_headwarm10_avg        mAP=85.74%  R1=94.69%
 └─ Spread: 3.03% → SIGNIFICANT (Δ=3.03%)
+```

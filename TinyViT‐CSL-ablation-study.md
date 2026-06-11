@@ -66,3 +66,91 @@ Experiment                                  mAP      R1   Δ mAP Best@   Loss   
 │  c_branch_headwarm10_avg        mAP=85.74%  R1=94.69%
 └─ Spread: 3.03% → SIGNIFICANT (Δ=3.03%)
 ```
+
+Resize vs Resize Pad
+
+```bash
+(boxmot) ➜  boxmot git:(codex/remove-backward-compat-shims) ✗ MPLCONFIGDIR=/tmp/matplotlib uv run python tools/analysis/reid_embeddings.py \
+  --checkpoints \
+    runs/ablation_csl_tinyvit_23m_scientific/0_control/a_concat_512/best.pt \
+    runs/ablation_csl_tinyvit_23m_scientific/1_preprocess/a_resize_pad_concat_512/best.pt \
+  --model csl_tinyvit_23m csl_tinyvit_23m \
+  --preprocess resize resize_pad \
+  --dataset market1501 \
+  --data-dir ./Market-1501-v15.09.15 \
+  --device mps \
+  --imgsz 384,128 \
+  --batch-size 64 \
+  --flip-tta \
+  --skip-tsne \
+  --output runs/reid_analysis/csl23m_resize_vs_resize_pad_matched
+
+============================================================
+ReID Embedding Analysis
+============================================================
+Dataset:     market1501
+Data dir:    ./Market-1501-v15.09.15
+Device:      mps
+Checkpoints: 2
+Preprocess:  resize, resize_pad
+Output:      runs/reid_analysis/csl23m_resize_vs_resize_pad_matched
+
+Query: 3368 images  |  Gallery: 15913 images
+
+─── Loading a_concat_512/best.pt ───
+  Model: csl_tinyvit_23m  |  Params: 25,219,714  |  GMACs: 7.42  |  GFLOPs: 14.83  |  Epoch: 200
+  Preprocess: resize
+  Extracting query features (flip-TTA)...
+    Extracting:   0%|                                                                            | 0/53 [00:00<?, ?batch/s]/Users/mikel.brostrom/boxmot/.venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:1118: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+    → 3368 × 1536-d                                                                                                        
+  Extracting gallery features (flip-TTA)...
+    → 15913 × 1536-d                                                                                                       
+  Computing metrics...
+    mAP=89.00%  R1=95.34%  R5=98.52%  R10=99.05%
+  Computing distance stats (query split, 3368 samples)...
+    Intra-class: med=0.2799  mean=0.3026  std=0.1341
+    Inter-class: med=1.0038  mean=0.9896  std=0.1104
+    Separation:  0.7239
+  Computing per-identity AP...
+    750 IDs  |  AP range: [0.30%, 100.00%]  std=0.1719
+
+─── Loading a_resize_pad_concat_512/best.pt ───
+  Model: csl_tinyvit_23m  |  Params: 25,219,714  |  GMACs: 7.42  |  GFLOPs: 14.83  |  Epoch: 190
+  Preprocess: resize_pad
+  Extracting query features (flip-TTA)...
+    → 3368 × 1536-d                                                                                                        
+  Extracting gallery features (flip-TTA)...
+    → 15913 × 1536-d                                                                                                       
+  Computing metrics...
+    mAP=88.07%  R1=94.66%  R5=98.13%  R10=98.96%
+  Computing distance stats (query split, 3368 samples)...
+    Intra-class: med=0.2652  mean=0.2912  std=0.1377
+    Inter-class: med=1.0012  mean=0.9880  std=0.1063
+    Separation:  0.7360
+  Computing per-identity AP...
+    750 IDs  |  AP range: [2.02%, 100.00%]  std=0.1768
+
+────────────────────────────────────────────────────────────
+Generating plots...
+  Saved distance histograms → runs/reid_analysis/csl23m_resize_vs_resize_pad_matched/distance_histograms.png
+  Saved per-identity AP plot → runs/reid_analysis/csl23m_resize_vs_resize_pad_matched/per_identity_ap.png
+  Saved comparison bars → runs/reid_analysis/csl23m_resize_vs_resize_pad_matched/comparison.png
+  Saved summary → runs/reid_analysis/csl23m_resize_vs_resize_pad_matched/summary.json
+
+============================================================
+COMPARISON TABLE
+============================================================
+Model                              Params    GMACs   GFLOPs      mAP       R1       R5      R10      Sep
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+csl_tinyvit_23m                25,219,714     7.42    14.83  89.00%  95.34%  98.52%  99.05%  0.7239
+csl_tinyvit_23m (a_resize_pad_concat_512) 25,219,714     7.42    14.83  88.07%  94.66%  98.13%  98.96%  0.7360
+============================================================
+
+All outputs saved to: runs/reid_analysis/csl23m_resize_vs_resize_pad_matched/
+```
+
+<img width="1484" height="732" alt="comparison" src="https://github.com/user-attachments/assets/9ae9704d-de4f-4090-97ca-74e3bd149e26" />
+<img width="2084" height="728" alt="distance_histograms" src="https://github.com/user-attachments/assets/9bcb5030-1f4a-4f13-8f06-b9fbc502d596" />
+<img width="2088" height="1181" alt="per_identity_ap" src="https://github.com/user-attachments/assets/de852f35-e435-4ab5-adec-eb91a54a94b8" />
+

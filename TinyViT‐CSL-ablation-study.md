@@ -11,21 +11,21 @@ Compare with:
   ABLATION SUMMARY: runs/ablation_csl_tinyvit_23m_head  (12 experiments)
 ═════════════════════════════════════════════════════════════════════════════════════
 
-Experiment                             mAP     R1   Δ mAP Best@   Loss   Trip
-─────────────────────────────────────────────────────────────────────────────────────
-1_pool/a_gem_only                   88.79% 95.31%   +0.52   190  1.202 0.5083 ★
-4_combo/b_gem_headwarm10_no_branch  88.77% 95.31%   +0.50   190  1.214 0.5123
-4_combo/a_gem_branch_no_headwarm    88.50% 95.19%   +0.23   200  1.209 0.5201
-0_baseline/b_full_gem_branch_headwarm10 88.27% 95.16%   +0.00   200  1.235 0.5365
-2_metric/b_branch_weight_0.25       87.76% 95.16%   -0.51   200  1.247 0.5179
-2_metric/a_branch_only_w0.5         87.47% 95.16%   -0.80   180  1.230 0.5129
-2_metric/c_branch_weight_1.0        87.42% 94.63%   -0.85   200  1.252 0.5241
-0_baseline/a_top3_avg_rawmean       86.92% 95.01%   -1.35   200  1.222 0.5072
-4_combo/c_branch_headwarm10_avg     85.74% 94.69%   -2.53   200  1.269 0.5171
-3_headwarm/a_head_5                 84.79% 93.91%   -3.48   200  1.281 0.5130
-3_headwarm/b_head_10                84.21% 94.06%   -4.06   200  1.271 0.5110
-3_headwarm/c_head_20                83.64% 93.38%   -4.63   200  1.314 0.5235
-─────────────────────────────────────────────────────────────────────────────────────
+Experiment                                  mAP      R1   Δ mAP Best@   Loss    Trip
+───────────────────────────────────────────────────────────────────────────────────────
+1_pool/a_gem_only                        88.79%  95.31%   +0.52   190  1.202  0.5083 ★
+4_combo/b_gem_headwarm10_no_branch       88.77%  95.31%   +0.50   190  1.214  0.5123
+4_combo/a_gem_branch_no_headwarm         88.50%  95.19%   +0.23   200  1.209  0.5201
+0_baseline/b_full_gem_branch_headwarm10  88.27%  95.16%   +0.00   200  1.235  0.5365
+2_metric/b_branch_weight_0.25            87.76%  95.16%   -0.51   200  1.247  0.5179
+2_metric/a_branch_only_w0.5              87.47%  95.16%   -0.80   180  1.230  0.5129
+2_metric/c_branch_weight_1.0             87.42%  94.63%   -0.85   200  1.252  0.5241
+0_baseline/a_top3_avg_rawmean            86.92%  95.01%   -1.35   200  1.222  0.5072
+4_combo/c_branch_headwarm10_avg          85.74%  94.69%   -2.53   200  1.269  0.5171
+3_headwarm/a_head_5                      84.79%  93.91%   -3.48   200  1.281  0.5130
+3_headwarm/b_head_10                     84.21%  94.06%   -4.06   200  1.271  0.5110
+3_headwarm/c_head_20                     83.64%  93.38%   -4.63   200  1.314  0.5235
+───────────────────────────────────────────────────────────────────────────────────────
   Baseline: 88.27% mAP  |  Δ mAP = experiment − baseline
 
 ⚠  Possibly undertrained (best epoch near end):

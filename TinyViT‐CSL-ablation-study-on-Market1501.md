@@ -1,3 +1,76 @@
+## Hyperparameter experiments
+
+```bash
+═════════════════════════════════════════════════════════════════════════════════════
+  ABLATION SUMMARY: runs/ablation_csl_7m_tinyvit  (17 experiments)
+═════════════════════════════════════════════════════════════════════════════════════
+
+Experiment                             mAP     R1   Δ mAP Best@   Loss   Trip
+─────────────────────────────────────────────────────────────────────────────────────
+5_backbone/a_11m                    86.71% 94.89%   +3.51   200  1.243 0.5098 ★
+3_reg/b_wd_0.1                      83.55% 93.76%   +0.35   190  1.231 0.5078
+2_lr/e_warmup_20                    83.50% 93.38%   +0.30   200  1.214 0.5034
+2_lr/c_eta_min_1e-5                 83.44% 93.50%   +0.24   200  1.459 0.5009
+2_lr/a_high_1.4e-3                  83.25% 93.38%   +0.05   190  1.219 0.4884
+1_loss/a_baseline_triplet+center    83.20% 93.23%   +0.00   200  1.230 0.5054
+2_lr/d_warmup_5                     83.12% 93.47%   -0.08   190  1.234 0.5040
+1_loss/e_center_weight_1e-2         83.11% 93.32%   -0.09   200  1.232 0.5068
+4_ema/a_decay_0.999                 83.10% 92.84%   -0.10   180  1.238 0.5086
+3_reg/a_wd_0.01                     82.77% 93.26%   -0.43   190  1.223 0.5073
+1_loss/c_triplet_no_center          82.37% 93.41%   -0.83   200  1.233 0.5016
+3_reg/c_no_aug                      82.11% 92.76%   -1.09   200  1.114 0.4418
+2_lr/b_low_3.5e-4                   81.20% 92.58%   -2.00   190  1.283 0.5344
+1_loss/f_multisimilarity_concat_bn  78.94% 91.54%   -4.26   190  0.786 0.0449
+1_loss/d_multisimilarity_raw_mean   77.25% 91.15%   -5.95   200  0.787 0.0525
+1_loss/b_ce_only                    75.02% 90.32%   -8.18   160  0.741 0.0000
+4_ema/b_decay_0.9999                64.73% 84.35%  -18.47   200  1.237 0.5107
+─────────────────────────────────────────────────────────────────────────────────────
+  Baseline: 83.20% mAP  |  Δ mAP = experiment − baseline
+
+⚠  Possibly undertrained (best epoch near end):
+   1_loss/a_baseline_triplet+center: best@200/200
+   1_loss/c_triplet_no_center: best@200/200
+   1_loss/d_multisimilarity_raw_mean: best@200/200
+   1_loss/e_center_weight_1e-2: best@200/200
+   2_lr/c_eta_min_1e-5: best@200/200
+   2_lr/e_warmup_20: best@200/200
+   3_reg/c_no_aug: best@200/200
+   4_ema/b_decay_0.9999: best@200/200
+   5_backbone/a_11m: best@200/200
+
+┌─ 1_loss
+│  a_baseline_triplet+center      mAP=83.20%  R1=93.23%
+│  e_center_weight_1e-2           mAP=83.11%  R1=93.32%
+│  c_triplet_no_center            mAP=82.37%  R1=93.41%
+│  f_multisimilarity_concat_bn    mAP=78.94%  R1=91.54%
+│  d_multisimilarity_raw_mean     mAP=77.25%  R1=91.15%
+│  b_ce_only                      mAP=75.02%  R1=90.32%
+└─ Spread: 8.18% → SIGNIFICANT (Δ=8.18%)
+
+┌─ 2_lr
+│  e_warmup_20                    mAP=83.50%  R1=93.38%
+│  c_eta_min_1e-5                 mAP=83.44%  R1=93.50%
+│  a_high_1.4e-3                  mAP=83.25%  R1=93.38%
+│  d_warmup_5                     mAP=83.12%  R1=93.47%
+│  b_low_3.5e-4                   mAP=81.20%  R1=92.58%
+└─ Spread: 2.30% → SIGNIFICANT (Δ=2.30%)
+
+┌─ 3_reg
+│  b_wd_0.1                       mAP=83.55%  R1=93.76%
+│  a_wd_0.01                      mAP=82.77%  R1=93.26%
+│  c_no_aug                       mAP=82.11%  R1=92.76%
+└─ Spread: 1.44% → SIGNIFICANT (Δ=1.44%)
+
+┌─ 4_ema
+│  a_decay_0.999                  mAP=83.10%  R1=92.84%
+│  b_decay_0.9999                 mAP=64.73%  R1=84.35%
+└─ Spread: 18.37% → SIGNIFICANT (Δ=18.37%)
+
+┌─ 5_backbone
+│  a_11m                          mAP=86.71%  R1=94.89%
+└─ Spread: 0.00% → INCONCLUSIVE (<0.5%)
+```
+
 ## Head experiments
 
 ```bash

@@ -1,3 +1,5 @@
+## Head experiments
+
 ```bash
 ========================================================================
   ALL EXPERIMENTS COMPLETE
@@ -67,7 +69,7 @@ Experiment                                  mAP      R1   Δ mAP Best@   Loss   
 └─ Spread: 3.03% → SIGNIFICANT (Δ=3.03%)
 ```
 
-Resize vs Resize Pad
+## Resize vs Resize Pad
 
 ```bash
 (boxmot) ➜  boxmot git:(codex/remove-backward-compat-shims) ✗ MPLCONFIGDIR=/tmp/matplotlib uv run python tools/analysis/reid_embeddings.py \
@@ -101,8 +103,7 @@ Query: 3368 images  |  Gallery: 15913 images
   Model: csl_tinyvit_23m  |  Params: 25,219,714  |  GMACs: 7.42  |  GFLOPs: 14.83  |  Epoch: 200
   Preprocess: resize
   Extracting query features (flip-TTA)...
-    Extracting:   0%|                                                                            | 0/53 [00:00<?, ?batch/s]/Users/mikel.brostrom/boxmot/.venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:1118: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
-  super().__init__(loader)
+    Extracting:   0%|                                                                            | 0/53 [00:00<?, ?
     → 3368 × 1536-d                                                                                                        
   Extracting gallery features (flip-TTA)...
     → 15913 × 1536-d                                                                                                       
@@ -150,7 +151,33 @@ csl_tinyvit_23m (a_resize_pad_concat_512) 25,219,714     7.42    14.83  88.07%  
 All outputs saved to: runs/reid_analysis/csl23m_resize_vs_resize_pad_matched/
 ```
 
-<img width="1484" height="732" alt="comparison" src="https://github.com/user-attachments/assets/9ae9704d-de4f-4090-97ca-74e3bd149e26" />
-<img width="2084" height="728" alt="distance_histograms" src="https://github.com/user-attachments/assets/9bcb5030-1f4a-4f13-8f06-b9fbc502d596" />
-<img width="2088" height="1181" alt="per_identity_ap" src="https://github.com/user-attachments/assets/de852f35-e435-4ab5-adec-eb91a54a94b8" />
+<img width="900" alt="comparison" src="https://github.com/user-attachments/assets/9ae9704d-de4f-4090-97ca-74e3bd149e26" />
+
+<img width="900" alt="distance_histograms" src="https://github.com/user-attachments/assets/9bcb5030-1f4a-4f13-8f06-b9fbc502d596" />
+
+<img width="900" alt="per_identity_ap" src="https://github.com/user-attachments/assets/de852f35-e435-4ab5-adec-eb91a54a94b8" />
+
+```bash
+By the script’s Sep statistic, resize_pad separates slightly better:
+
+resize:     Sep = 0.7239
+resize_pad: Sep = 0.7360
+delta:      +0.0121
+That gain is tiny. It comes mostly from positives being closer together:
+
+Intra median:
+resize     0.2799
+resize_pad 0.2652  better
+
+Inter median:
+resize     1.0038
+resize_pad 1.0012  slightly worse
+So resize_pad tightens same-ID embeddings a bit, but does not push different IDs farther apart. Net separation improves by only +0.0121.
+
+The more important result is that retrieval got worse with resize_pad:
+
+mAP: 89.00% -> 88.07%  (-0.93)
+R1:  95.34% -> 94.66%  (-0.68)
+R5:  98.52% -> 98.13%  (-0.39)
+```
 

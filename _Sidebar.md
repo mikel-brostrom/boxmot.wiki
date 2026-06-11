@@ -5,7 +5,7 @@
 ## Experiments
 
 ### 2026
-- [CSL TinyViT ablation study](https://github.com/mikel-brostrom/boxmot/wiki/TinyViT%E2%80%90CSL-ablation-study)
+- [CSL TinyViT ablation study on Market1501](https://github.com/mikel-brostrom/boxmot/wiki/TinyViT%E2%80%90CSL-ablation-study-on-Market1501)
 - [Postprocessing analysis: GBRC vs GSI](https://github.com/mikel-brostrom/boxmot/wiki/Postprocessing-experiments-GBRC-vs-GSI)
 
 ### 2025

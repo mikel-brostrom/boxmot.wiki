@@ -224,6 +224,8 @@ csl_tinyvit_23m (a_resize_pad_concat_512) 25,219,714     7.42    14.83  88.07%  
 All outputs saved to: runs/reid_analysis/csl23m_resize_vs_resize_pad_matched/
 ```
 
+### Resize vs Resize Pad embedding analysis plots 
+
 <img width="900" alt="comparison" src="https://github.com/user-attachments/assets/9ae9704d-de4f-4090-97ca-74e3bd149e26" />
 
 <img width="900" alt="distance_histograms" src="https://github.com/user-attachments/assets/9bcb5030-1f4a-4f13-8f06-b9fbc502d596" />

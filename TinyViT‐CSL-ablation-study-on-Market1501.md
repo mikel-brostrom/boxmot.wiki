@@ -232,6 +232,8 @@ All outputs saved to: runs/reid_analysis/csl23m_resize_vs_resize_pad_matched/
 
 <img width="900" alt="per_identity_ap" src="https://github.com/user-attachments/assets/de852f35-e435-4ab5-adec-eb91a54a94b8" />
 
+### Resize vs Resize Pad numerical embedding analysis
+
 ```bash
 By the script’s Sep statistic, resize_pad separates slightly better:
 

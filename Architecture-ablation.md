@@ -1,9 +1,10 @@
+```bash
 ========================================================================
 ALL EXPERIMENTS COMPLETE
-Results in: runs/ablation_csl_tinyvit_23m_arch/
+Results in: runs/ablation_csl_tinyvit_23m_arch_fixes_dp02/
 ========================================================================
 Compare with:
-  uv run python tools/ablation_summary.py runs/ablation_csl_tinyvit_23m_arch
+  uv run python tools/ablation_summary.py runs/ablation_csl_tinyvit_23m_arch_fixes_dp02
 
 
 ═════════════════════════════════════════════════════════════════════════════════════
@@ -51,3 +52,4 @@ Experiment                             mAP     R1   Δ mAP Best@   Loss   Trip
 ┌─ 4_stage3
 │  a_rect_gelu_rawconcat_globalblock mAP=89.14%  R1=94.92%
 └─ Spread: 0.00% → INCONCLUSIVE (<0.5%)
+```
